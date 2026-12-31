@@ -1,0 +1,18 @@
+name: VIRAT KOHLI
+
+on:
+   push:
+      branches: 
+      - main
+
+jobs:
+  say-hello:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+        
+      - name: Print heyy king
+        run: echo "VIRAT KOHLI IS MY INSPIRATION"  
+        
+             
